@@ -1,8 +1,8 @@
 name: 1 - CurseForge Updates → Discord
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # Automatic release announcements are handled by IDiSSi.Bot on ZAP.
+  # Manual fallback only; running this manually can duplicate announcements.
   workflow_dispatch:
 
 permissions:
